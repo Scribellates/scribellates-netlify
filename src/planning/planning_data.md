@@ -31,7 +31,8 @@ planning:
         jeudi: []
         vendredi: []
         samedi: []
-        dimanche: []
+        dimanche:
+          - oeuvreUrl: /oeuvres/onigard-prequelle/
     - id: webnovel
       name: WebNovel
       logo: /images/sites/webnovel.png
@@ -52,6 +53,7 @@ planning:
         mercredi: []
         jeudi: []
         vendredi: []
-        samedi: []
+        samedi:
+          - oeuvreUrl: /oeuvres/last-hero/
         dimanche: []
 ---
